@@ -1,0 +1,4 @@
+txn_id,payee,amount_inr,status
+UPI203,Market,90,FAILED
+UPI206,Cafe,120,FAILED
+UPI209,Shop,75,FAILED
