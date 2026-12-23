@@ -1,0 +1,15 @@
+1. Maya registered. Email: maya.patel@example.com, Phone: XXXXXX6780, Date: 14/02/2026, Ticket: Rs 250
+2. Aarav registered. Email: aarav.23@example.com, Phone: XXXXXX3210, Date: 15/02/2026, Ticket: Rs 300
+3. Nisha registered. Email: nisha@example.com, Phone: XXXXXX2109, Date: 15/02/2026, Ticket: Rs 450
+4. Dev registered. Email: dev.shah@example.com, Phone: XXXXXX1098, Date: 16/02/2026, Ticket: Rs 200
+5. Tanya registered. Email: tanya.12@example.com, Phone: XXXXXX6655, Date: 16/02/2026, Ticket: Rs 500
+6. Ishan registered. Email: ishan-roy@example.com, Phone: XXXXXX5544, Date: 17/02/2026, Ticket: Rs 350
+7. Zoya registered. Email: zoya.patel@example.com, Phone: XXXXXX4433, Date: 18/02/2026, Ticket: Rs 600
+8. Om registered. Email: om@example.com, Phone: XXXXXX3322, Date: 18/02/2026, Ticket: Rs 250
+9. Riya registered. Email: riya.k@example.com, Phone: XXXXXX1122, Date: 19/02/2026, Ticket: Rs 400
+10. Kabir registered. Email: kabir99@example.com, Phone: XXXXXX2211, Date: 20/02/2026, Ticket: Rs 550
+11. Sana registered. Email: sana.ali@example.com, Phone: XXXXXX3311, Date: 20/02/2026, Ticket: Rs 300
+12. Arjun registered. Email: arjun@example.com, Phone: XXXXXX4411, Date: 21/02/2026, Ticket: Rs 700
+13. Karan registered. Email: karan.malhotraexample.com, Phone: XXXXXX0987, Date: 21/02/2026, Ticket: Rs 150
+14. Tanvi registered. Email: tanvi.desai@examplecom, Phone: XXXXXX3098, Date: 22/02/2026, Ticket: Rs 450
+15. Ravi registered. Email: @example.com, Phone: XXXXXX8901, Date: 22/02/2026, Ticket: Rs 250
